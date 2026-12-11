@@ -1,0 +1,75 @@
+@font-face {
+  font-family: "AreYouSerious";
+  src: url("AreYouSerious-Regular.ttf") format("truetype");
+}
+
+section{
+    background-color:rgb(102, 3, 20);
+    height: 200px;
+    width: 100%;
+}
+
+header{
+    color: white;
+    text-align: center;
+    font-family: 'AreYouSerious', sans-serif;
+    font-size: 30px;
+}
+
+.clothes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+    
+}
+
+.clothes a{
+    text-decoration: none;
+    color: white;
+}
+
+body{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-family: 'AreYouSerious', sans-serif;
+    text-align: center;
+}
+
+h2{
+    font-family: 'AreYouSerious', sans-serif;
+    font-size: 50px;
+    color: white;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.dresses, .mesh-tops, .ribbons, .cardiganns, .hatss, .baggs, .ttops {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+h2, h3 {
+    width: 100%;   /* heading gets its own row above the photos */
+}
+
+video {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+img:hover {
+    transform: scale(2.00);
+}
